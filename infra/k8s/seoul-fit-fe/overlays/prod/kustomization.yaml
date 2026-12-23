@@ -7,6 +7,7 @@ resources:
   # Applications tracking the same cluster-scoped resource.
   # host는 httproute.yaml 참조 (TLS는 Gateway 종단)
   - httproute.yaml
+  - networkpolicy.yaml
 images:
   - name: registry.damecasol.com/seoul-fit/frontend
     newName: registry.damecasol.com/seoul-fit/frontend
